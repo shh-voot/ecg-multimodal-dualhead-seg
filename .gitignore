@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+*.npy
+*.npz
+*.log
+runs*/
+checkpoints*/
+data/
+paper_work/
+conda_env_backup/
+.vscode/
+.idea/
+.DS_Store
